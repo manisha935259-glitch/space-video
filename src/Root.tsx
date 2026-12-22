@@ -6,7 +6,7 @@ export const RemotionRoot: React.FC = () => {
     <Composition
       id="SpaceVideo"
       component={SpaceVideo}
-      durationInFrames={150}
+      durationInFrames={555}
       fps={30}
       width={1920}
       height={1080}
