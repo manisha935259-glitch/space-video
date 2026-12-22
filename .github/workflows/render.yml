@@ -18,13 +18,11 @@ jobs:
         with:
           node-version: 20
 
-      - name: Install Chromium
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y chromium-browser ffmpeg fonts-inter
-
       - name: Install dependencies
         run: npm install
+
+      - name: Ensure Remotion browser
+        run: npx remotion browser ensure
 
       - name: Render video
         run: npx remotion render SpaceVideo out/video.mp4 --codec=h264 --crf=18 --concurrency=2
